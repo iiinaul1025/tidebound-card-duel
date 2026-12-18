@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound — Duel of the Drowned Crown</title>
+<link rel="stylesheet" href="css/table.css">
+</head>
+<body>
+<canvas id="sea" aria-hidden="true"></canvas>
+<main id="app">
+  <section id="table" aria-label="Tidebound card table">
+    <div id="enemy-bar"></div>
+    <div id="intent-bar" role="status"></div>
+    <div id="enemy-board" class="board-row"></div>
+    <div id="midline">
+      <div id="log" aria-live="polite"></div>
+      <div id="turn-badge"></div>
+      <div id="chain-badge"></div>
+      <button id="end-turn" type="button">End Turn&nbsp;<kbd>E</kbd></button>
+    </div>
+    <div id="player-board" class="board-row"></div>
+    <div id="player-zone">
+      <div id="player-bar"></div>
+      <div id="hand" aria-label="Your hand"></div>
+      <div id="side-tools">
+        <button id="help-btn" type="button">? Help <kbd>H</kbd></button>
+        <button id="sound-btn" type="button">Sound On</button>
+        <button id="restart-btn" type="button">Restart <kbd>R</kbd></button>
+        <p class="keys-hint">Keys <b>1–8</b> play a card<br><b>E</b> end turn · <b>R</b> restart</p>
+      </div>
+    </div>
+    <div id="fx-layer" aria-hidden="true"></div>
+  </section>
+  <div id="overlay"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
